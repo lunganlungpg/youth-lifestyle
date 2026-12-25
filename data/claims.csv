@@ -1,0 +1,18 @@
+id,topic,region,group,metric,value,low,high,unit,period,n,kind,source,ref,check,check_url,note
+clubs,company,world,Strava users,Clubs on Strava,1,,,million clubs,2025,,platform data,Strava,,confirmed,https://sgbonline.com/stravas-year-in-sport-trend-report-highlights-gen-zs-passion-for-run/,The survey text mixed up all clubs and new clubs.
+club_social,company,world,Gen Z on Strava,Join a fitness group mainly to meet people,55,,,%,as quoted in 2025,,survey,Strava,,confirmed,https://www.endurancesportswire.com/?p=221014,
+run_clubs_in,company,India,all,Run clubs,700,,,clubs,2025,,platform data,Strava as cited,9,not checked,,
+lonely,company,world,adults in 142 countries,Feel lonely,24,,,%,as cited,,survey,Meta and Gallup,,not checked,,
+no_date_spend,company,US,ages 18–29,Spend nothing on dating,51,,,%,2026,1133,survey,Bank of America,6,confirmed,https://www.atmmarketplace.com/news/gen-z-reports-putting-more-focus-on-financial-responsibility-bank-of-america-study-reveals/,
+drink_us,alcohol,US,adults,Drink alcohol,54,,,%,July 2026,1200,survey,Gallup,,confirmed,https://news.gallup.com/poll/713534/americans-drinking-remains-record-low,The lowest since Gallup began to ask in 1939.
+drink_young,alcohol,US,ages 18–34,Drink alcohol,50,,,%,July 2026,,survey,Gallup,,confirmed,https://www.vinetur.com/en/amp/20260820105871/gallup-finds-54-of-us-adults-drink-alcohol-tying-a-record-low.html,
+drink_young_2023,alcohol,US,ages 18–34,Drink alcohol,58,,,%,2023,,survey,Gallup,,confirmed,https://goodfaithmedia.org/alcohol-consumption-in-u-s-remains-at-record-lows/,Another Gallup article gives 59%.
+drink_young_2002,alcohol,US,ages 18–34,Drink alcohol,72,,,%,2001–2003,,survey,Gallup,,not checked,,
+stress_world,mind,world,Gen Z,Stressed or anxious all or most of the time,34,,,%,2026,14384,survey,Deloitte,1,corrected,https://www.deloitte.com/global/en/issues/work/world-mental-health-day,The survey text said 35%. It was 40% in 2025.
+stress_mill,mind,world,Millennials,Stressed or anxious all or most of the time,30,,,%,2026,8211,survey,Deloitte,1,confirmed,https://www.deloitte.com/global/en/issues/work/world-mental-health-day,34% in 2025.
+stress_india,mind,India,Gen Z,Stressed or anxious all or most of the time,24,,,%,2026,,survey,Deloitte India,3,not checked,,The India sample has 806 people of both generations. The Gen Z part is not given.
+stress_india_mill,mind,India,Millennials,Stressed or anxious all or most of the time,18,,,%,2026,,survey,Deloitte India,3,not checked,,
+treatment_gap,mind,India,all,"Of people with a mental disorder, get no treatment",84.5,83,86,%,as cited,,survey,National Mental Health Survey,17,not checked,,
+psychiatrists,mind,India,all,"Psychiatrists for every 100,000 people",0.5,0.3,0.75,"per 100,000",as cited,,estimate,As cited in the survey text,17,not checked,,The WHO benchmark is 3.
+wearables,technology,world,Gen Z,Use health wearables or tracking tools,75,,,%,June 2026,,survey,McKinsey,2,not checked,,
+screen_limit,technology,world,Gen Z,Limit their screen time,46,,,%,2026,,survey,Eventbrite,,not checked,,
